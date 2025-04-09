@@ -41,3 +41,9 @@
   * data models
   * tools
   * standardization of data
+
+* Data Observability framework:
+  * Quality Metrics - Identify Freshness, Completeness, Uniqueness, Distribution
+  * Metadata
+  * logs
+  * Alerting
