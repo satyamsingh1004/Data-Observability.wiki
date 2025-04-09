@@ -18,3 +18,8 @@
   * Metrics 
   * Logs
   * Traces
+
+* Applications of data observability
+  * Data Pipelines
+  * Anomaly detection
+  * column and row validation
