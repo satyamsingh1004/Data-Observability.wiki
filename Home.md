@@ -24,3 +24,20 @@
   * Data Pipelines
   * Anomaly detection
   * column and row validation
+
+* Benefits of data observability
+  * System performance and health insights
+  * End to end data visibility
+  * Simplified Root Cause analysis
+  * Rapid identification of issues
+  * More efficient data
+  * Greater Reliability
+  * Reduced downtime
+  
+* Challenges of data observability
+  * Siloed data
+  * Organizational buy-in
+  * integration
+  * data models
+  * tools
+  * standardization of data
