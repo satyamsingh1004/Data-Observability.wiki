@@ -8,3 +8,13 @@
   * Volume: The amount of data flowing through your systems. Are there sudden drops or spikes that indicate a problem?
   * Schema: The structure and organization of your data. Are there unexpected schema changes that could break downstream processes? 
   * Lineage: The end-to-end journey of your data, from its source to its consumption. Where did the data come from? What transformations did it undergo?
+
+* Why Data Observability is important
+  * Massive amount of data
+  * Disparate Systems: centralized view of data health across diverse systems
+  * External source of data
+
+* Key elements of Observability
+  * Metrics 
+  * Logs
+  * Traces
