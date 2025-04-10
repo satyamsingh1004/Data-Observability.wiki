@@ -72,4 +72,6 @@
 
 * Types of Observability
   * Infrastructure Observability
-  * 
+  * ML Observability:
+    * Monitoring the performance of ML models
+  * Data Observability
