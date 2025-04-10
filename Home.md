@@ -47,3 +47,11 @@
   * Metadata
   * logs
   * Alerting
+
+* Data Observability tools
+  * Key features
+    * Seamless integration with existing data infrastructure
+    * Data at rest monitoring
+    * Easy to setup
+    * Provides reach context
+    * Proactive analysis & remediation
