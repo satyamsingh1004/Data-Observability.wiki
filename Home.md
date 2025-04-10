@@ -55,3 +55,17 @@
     * Easy to setup
     * Provides reach context
     * Proactive analysis & remediation
+  * Existing Tools
+    * Amazon SageMaker
+    * Arize
+    * Acceldata
+    * Bigeye
+    * Databand
+    * Datafold
+    * Evidently
+    * Integrate.io
+    * Monte Carlo
+    * Neptune
+    * Qualdo
+    * Soda
+    * WhyLabs
