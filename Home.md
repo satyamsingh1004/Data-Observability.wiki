@@ -69,3 +69,7 @@
     * Qualdo
     * Soda
     * WhyLabs
+
+* Types of Observability
+  * Infrastructure Observability
+  * 
